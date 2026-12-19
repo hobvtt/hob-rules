@@ -1,7 +1,4 @@
-# Hob Rules
+# hob-rules
 
-A deterministic, headless, system-neutral mechanical execution library. Small powerful primitives compose into complex game behavior.
-
-**Status:** pre-release architecture and initial development. No supported release yet.
-
-See [architecture](docs/architecture.md) and [contributor guidance](AGENTS.md).
+This work lives in [hobvtt/hob](https://github.com/hobvtt/hob) as the `@hobvtt/rules` package.
+See hob's [architecture](https://github.com/hobvtt/hob/blob/main/docs/architecture.md).
